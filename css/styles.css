@@ -503,8 +503,15 @@ a:hover {
   padding: 3px;
 }
 
-/* Program logo shown under the badge (Buddy Program) */
+/* Program logo in the issued banner, next to Verify (Buddy Program) */
 .program-logo {
-  width: 180px;
-  height: auto;
+  height: 40px;
+  width: auto;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .program-logo {
+    height: 30px;
+  }
 }
