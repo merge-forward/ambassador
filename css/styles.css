@@ -503,11 +503,16 @@ a:hover {
   padding: 3px;
 }
 
-/* Program logo in the issued banner, next to Verify (Buddy Program) */
+/* Program logo in the issued banner, centered between the text and Verify (Buddy Program) */
+.issued-banner:has(.program-logo) .issued-info {
+  flex: 0 1 auto;
+}
+
 .program-logo {
   height: 40px;
   width: auto;
   flex-shrink: 0;
+  margin-inline: auto;
 }
 
 @media (max-width: 768px) {
