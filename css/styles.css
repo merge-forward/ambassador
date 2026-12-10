@@ -482,3 +482,29 @@ a:hover {
     font-size: 24px;
   }
 }
+
+/* ============================================
+   GENERIC BADGE PAGES (badges/)
+   ============================================ */
+
+/* Follow-up paragraphs of a multi-paragraph description */
+.badge-description + .badge-description {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* Badge image used as the avatar in the issued banner */
+.issued-avatar-badge {
+  background: var(--color-white);
+}
+
+.issued-avatar-badge img {
+  object-fit: contain;
+  padding: 3px;
+}
+
+/* Program logo shown under the badge (Buddy Program) */
+.program-logo {
+  width: 220px;
+  height: auto;
+}
