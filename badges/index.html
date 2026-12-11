@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merge Forward — Badges</title>
+  <meta name="description" content="All badges issued by the Merge Forward community: Ambassador, Buddy Program, Top Contributor and Community Group Co-Lead." />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+
+
+    .hero {
+      background: var(--color-violet);
+      padding: 64px var(--space-xl) 56px;
+      text-align: center;
+    }
+
+  .hero-logo img {
+  width: 350px; 
+  height: auto;
+  margin-bottom: 2rem;
+}
+
+    .hero-label {
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--color-amber);
+      margin-bottom: var(--space-md);
+    }
+
+    .hero h1 {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 48px;
+      color: var(--color-white);
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: var(--space-md);
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: rgba(255,255,255,0.65);
+      max-width: 560px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .badges-grid {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: var(--space-xl) var(--space-lg);
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: var(--space-lg);
+    }
+
+    .badge-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: var(--space-md);
+      text-decoration: none;
+      color: inherit;
+      transition: box-shadow 0.2s ease, transform 0.2s ease;
+    }
+
+    .badge-card:hover {
+      box-shadow: var(--shadow-md);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+
+    .card-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: var(--radius-full);
+      background: var(--color-navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--color-white);
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .card-badge {
+      width: 160px;
+      height: auto;
+      filter: drop-shadow(0 6px 16px rgba(44, 44, 94, 0.2));
+    }
+
+    .card-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .card-name {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--color-navy);
+      letter-spacing: -0.01em;
+    }
+
+    .card-badge-label {
+      font-family: var(--font-body);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-blue);
+    }
+
+    .card-desc {
+      font-size: 14px;
+      color: var(--color-muted);
+      line-height: 1.5;
+      margin-top: var(--space-sm);
+    }
+
+    .card-pill {
+      background: var(--color-violet);
+      color: #fff;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: var(--radius-full);
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 { font-size: 32px; }
+      .badges-grid { padding: var(--space-lg) var(--space-md); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="../index.html" class="logo">
+      <img src="../assets/logo.png" alt="Merge Forward" />
+    </a>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-logo">
+      <img src="../assets/logo.png" alt="Merge Forward Logo" />
+    </div>
+    <p class="hero-label">Community recognition</p>
+    <h1>Merge Forward Badges</h1>
+    <p>Every badge issued by the Merge Forward community. Open a badge to see what it recognizes and how it is earned.</p>
+  </section>
+
+  <!-- BADGE CARDS -->
+  <div class="badges-grid">
+
+    <a href="../index.html" class="badge-card">
+      <img class="card-badge" src="../assets/badge-ambassador.png" alt="Merge Forward Ambassador badge" />
+      <div>
+        <p class="card-name">Merge Forward Ambassador</p>
+        <p class="card-desc">Awarded to community members who champion Merge Forward&#x27;s mission for the future of open source.</p>
+      </div>
+      <span class="card-pill">Ambassador</span>
+    </a>
+
+    <a href="buddy-program-reviewer.html" class="badge-card">
+      <img class="card-badge" src="../assets/badge-buddy-program-reviewer.png" alt="Buddy Program Reviewer badge" />
+      <div>
+        <p class="card-name">Buddy Program Reviewer</p>
+        <p class="card-desc">Awarded to community members who reviewed mentor and mentee applications for the Merge Forward Buddy Program.</p>
+      </div>
+      <span class="card-pill">2027</span>
+    </a>
+
+    <a href="buddy-program-mentor.html" class="badge-card">
+      <img class="card-badge" src="../assets/badge-buddy-program-mentor.png" alt="Buddy Program Mentor badge" />
+      <div>
+        <p class="card-name">Buddy Program Mentor</p>
+        <p class="card-desc">Awarded to experienced cloud native community members who mentored someone through the Merge Forward Buddy Program.</p>
+      </div>
+      <span class="card-pill">2026</span>
+    </a>
+
+    <a href="buddy-program-mentee.html" class="badge-card">
+      <img class="card-badge" src="../assets/badge-buddy-program-mentee.png" alt="Buddy Program Mentee badge" />
+      <div>
+        <p class="card-name">Buddy Program Mentee</p>
+        <p class="card-desc">Awarded to community members who completed a mentorship through the Merge Forward Buddy Program.</p>
+      </div>
+      <span class="card-pill">2026</span>
+    </a>
+
+    <a href="top-contributor-2026.html" class="badge-card">
+      <img class="card-badge" src="../assets/badge-top-contributor-2026.png" alt="Top Contributor 2026 badge" />
+      <div>
+        <p class="card-name">Top Contributor 2026</p>
+        <p class="card-desc">Awarded to community members who kept Merge Forward running this year.</p>
+      </div>
+      <span class="card-pill">2026</span>
+    </a>
+
+    <a href="community-group-co-lead-2026.html" class="badge-card">
+      <img class="card-badge" src="../assets/badge-community-group-co-lead-2026.png" alt="Community Group Co-Lead 2026 badge" />
+      <div>
+        <p class="card-name">Community Group Co-Lead 2026</p>
+        <p class="card-desc">Awarded to the people who co-led Merge Forward&#x27;s community groups in 2026.</p>
+      </div>
+      <span class="card-pill">2026</span>
+    </a>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>
+      &copy; 2026 Merge Forward Community &mdash;
+      <a href="https://community.cncf.io/merge-forward-working-group/" target="_blank" rel="noopener">CNCF Working Group</a>
+    </p>
+  </footer>
+
+</body>
+</html>

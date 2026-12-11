@@ -482,3 +482,41 @@ a:hover {
     font-size: 24px;
   }
 }
+
+/* ============================================
+   GENERIC BADGE PAGES (badges/)
+   ============================================ */
+
+/* Follow-up paragraphs of a multi-paragraph description */
+.badge-description + .badge-description {
+  border-top: none;
+  padding-top: 0;
+}
+
+/* Badge image used as the avatar in the issued banner */
+.issued-avatar-badge {
+  background: var(--color-white);
+}
+
+.issued-avatar-badge img {
+  object-fit: contain;
+  padding: 3px;
+}
+
+/* Program logo in the issued banner, centered between the text and Verify (Buddy Program) */
+.issued-banner:has(.program-logo) .issued-info {
+  flex: 0 1 auto;
+}
+
+.program-logo {
+  height: 40px;
+  width: auto;
+  flex-shrink: 0;
+  margin-inline: auto;
+}
+
+@media (max-width: 768px) {
+  .program-logo {
+    height: 30px;
+  }
+}
